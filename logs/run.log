@@ -1,0 +1,11 @@
+2026-12-12T13:56:17+03:00 [INFO] START db=pm07_v04
+2026-12-12T13:56:17+03:00 [INFO] schema_only=/home/hotline/pm07_v04/backups/pm07_v04_schema_20261212_135617.sql
+2026-12-12T13:56:17+03:00 [INFO] END result=OK
+2026-12-12T13:57:04+03:00 [INFO] START db=pm07_v04
+2026-12-12T13:57:04+03:00 [ERROR] exit=1
+2026-12-12T14:00:01+03:00 [INFO] START db=pm07_v04
+2026-12-12T14:00:01+03:00 [INFO] schema_only=/home/hotline/pm07_v04/backups/pm07_v04_schema_20261212_140001.sql
+2026-12-12T14:00:01+03:00 [INFO] END result=OK
+2026-12-12T14:05:08+03:00 [INFO] START db=pm07_v04
+2026-12-12T14:05:08+03:00 [INFO] schema_only=/home/hotline/pm07_v04/backups/pm07_v04_schema_20261212_140508.sql bytes=3498 elapsed_ms=90
+2026-12-12T14:05:08+03:00 [INFO] END result=OK
